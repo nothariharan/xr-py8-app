@@ -1,0 +1,4 @@
+[project]
+name = "xrpy8app"
+version = "1.0.0"
+dependencies = ["r8kit @ git+https://github.com/nothariharan/xr-py8-lib"]
